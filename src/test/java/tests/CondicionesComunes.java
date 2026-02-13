@@ -46,10 +46,10 @@ public class CondicionesComunes {
 
     @AfterMethod
     public void tearDown(ITestResult result) {
-        System.out.println("El test "+result.getMethod().getDescription()+" resulto: "+result.getStatus());
-        if (!result.isSuccess()) {
-            Helpers.takeScreenshot("Error",driver);
-        }
+//        System.out.println("El test "+result.getMethod().getDescription()+" resulto: "+result.getStatus());
+//        if (!result.isSuccess()) {
+//            Helpers.takeScreenshot("Error",driver);
+//        }
         driver.quit();
     }
 }

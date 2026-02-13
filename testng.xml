@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" ?>
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
-<suite name="Suite de pruebas personalizadas">
+<suite name="Suite de pruebas personalizadas" time-out="6000">
     <test name="Casos de llenado de datos">
         <classes>
             <class name="tests.PrimeraSuite"></class>

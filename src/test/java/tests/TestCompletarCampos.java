@@ -1,6 +1,5 @@
 package tests;
 
-
 import helpers.WebDriverManager;
 import pages.PageHome;
 import pages.PageLogin;

@@ -3,7 +3,6 @@ package tests;
 import helpers.WebDriverManager;
 import pages.PageHome;
 import org.testng.annotations.Test;
-
 import java.time.Duration;
 
 public class TestsNavegacion extends CondicionesComunes{
